@@ -1,0 +1,1 @@
+Your Expected Weighted Portfolio Yield is the average of the rate (%) you receive on your notes, weighted by the amount you've invested in each note.

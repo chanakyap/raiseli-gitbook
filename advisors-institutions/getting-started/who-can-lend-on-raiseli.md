@@ -1,0 +1,1 @@
+The founders of Raiseli have been sourcing commercial real estate debt, trust deeds, and mortgages on behalf of their private circle of high net worth individuals and institutions since 2003. Investment opportunities are currently offered to accredited investors as defined by rule 501 of Regulation D of the Securities Act of 1933.

@@ -1,0 +1,3 @@
+A personal guarantee is an unsecured written promise from a business owner or executive guaranteeing payment on the loan in the event the business (the borrower of record) does not pay. Because it is unsecured, a personal guarantee is not usually tied to a specific asset. However, in the event of non-payment, the lender can claim the guarantor's personal assets.  
+  
+Often smaller balance commercial real estate loans are made through special purpose LLCs or small business entities. A personal guarantee provides added assurance that the owner(s) are committed to the business and its obligations to repay.

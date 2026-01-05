@@ -1,0 +1,5 @@
+**Auto Log Out Due to Site Inactivity** 
+
+Both Users and Administrators are automatically logged out after a period of inactivity.  30 seconds before auto-logout, they receive a warning.   To avoid auto-logout they must activate their cursor on the site.   After the 30 second warning, the pop-up modal disappears and when the user or administrator attempts to navigate, they are taken to a fresh sign-in page.  
+
+The auto-logout has only 2 main control parameters for the whole site (_not different_ for user and admin): (1) _Idle Parameter_ (in seconds) which is used to detect the length of **_no activity_** on the Raiseli site by a user agent (browser)and (2) _Timeout Parameter_ (in seconds) which is the warning modal time, to inform the user to do some activity (mouse movement) on the Raiseli tab lest auto-logout will happen. These two parameters are set for 300 seconds (5mins) and 30 seconds respectively for the prod site. For the **stage site**, these two parameters are set for 1800 seconds (30mins) and 30 seconds respectively.

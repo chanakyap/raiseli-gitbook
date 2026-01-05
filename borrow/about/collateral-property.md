@@ -1,0 +1,1 @@
+Collateral Property is the real property pledged as security for the repayment of the borrower's loan.

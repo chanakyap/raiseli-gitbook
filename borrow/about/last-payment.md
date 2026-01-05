@@ -1,0 +1,1 @@
+Last Payment is the distribution date of the most recent borrower payment.

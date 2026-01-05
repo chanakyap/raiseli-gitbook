@@ -1,0 +1,1 @@
+**Active Projects** are investment opportunities on the Raiseli platform that are open and available to accredited investors who are also approved members of Raiseli.com.

@@ -1,0 +1,9 @@
+**Amortization Type** refers to the method or process of paying off the principal portion of the debt over time through regular payments. On the Raiseli platform, we have three types of amortized loans: Full Amortization, Interest Only and Other.  
+  
+**Full amortization** means at the end of the payment schedule for the agreed upon loan term; the unpaid principal balance will equate to zero. The principal amount borrowed is paid off in full.  
+  
+**Interest only** loans do not include any payments of principal during the term or life of the loan and are considered a "non-amortizing" loan. The borrower only pays the interest due monthly. At the end of the agreed upon loan term, the borrower is required to make a balloon payment for the entire unpaid principal balance.  
+  
+In between the spectrum of "Full Amortization" and "Interest Only" loans, there are numerous other amortization possibilities, which are called "**Other**" on the Raiseli platform. One of the more common examples is to amortize the principal payments over 10, 15, 20, or 30 years, while the borrower agrees to make a balloon payment for the remaining unpaid principal balance at the end of shorter agreed upon term, usually a 3,5,7, or 10-year term. Here's an example. "Amortized over 30; Due & Payable in 5" would mean an amortization period of 30 years is used to calculate the monthly borrower payments, but at the end of the 5 years agreed upon term, the unpaid principal balance is due in full as a balloon payment.  
+  
+In all cases, you can review the details of your projects' amortization type and schedule by clicking on the link on the Loan Detail Page for Amortization Type. Or if you are already an investor, the amortization schedule will also be contained in your original subscription document and in the online loan documents tab for your projects.

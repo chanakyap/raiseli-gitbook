@@ -1,0 +1,1 @@
+Expected Return is the sum of the percentage weighting of the unpaid principal balance for each note in your account, multiplied by the note's annualized net rate.

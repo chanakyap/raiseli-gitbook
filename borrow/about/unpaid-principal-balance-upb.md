@@ -1,0 +1,1 @@
+The remaining principal portion of the loan owed to the noteholder is called the unpaid principal balance. UPB for short. After the borrower makes a payment, and if that payment includes a portion of principal repayment, then the unpaid principal balance on your note will decline by the amount of principal paid back. When the loan is paid off in full, the UPB is zero ($0).

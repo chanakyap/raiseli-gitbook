@@ -1,0 +1,1 @@
+**The Current UPB** or Unpaid Principal Balance represents the current principal amount that the borrower still owes on the loan.  The term can also refer to the unpaid principal balance for each note that represents a fractional ownership of the loan.

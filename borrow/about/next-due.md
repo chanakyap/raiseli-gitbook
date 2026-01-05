@@ -1,0 +1,1 @@
+**Next Due** is the date the next payment is to be made by the borrower.

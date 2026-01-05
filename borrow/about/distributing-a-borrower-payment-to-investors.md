@@ -1,0 +1,1 @@
+Following video shows how to distribute Borrower Payments to Investors.

@@ -1,0 +1,3 @@
+A servicing fee is paid monthly by investors in the project for services such as records keeping, collecting the escrow payments, and use of the Raiseli platform. The fee is deducted from the borrower payment before distribution. It is calculated monthly on a per annum percentage of the remaining unpaid principal mortgage balance.  
+  
+For example, if the UPB (unpaid principal balance ) is $1, 200,000 , a 1% fee equals $12,000.00 per annum. The service fee for the month would be $12,000/12 or $1200. The $1200 fee is applied pro-rata to each investor's fractional interest and is deducted from the borrower's monthly payment.

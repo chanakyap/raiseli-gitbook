@@ -1,0 +1,1 @@
+Rate is the interest rate the borrower pays on the loan. The borrower "Rate" less Raiseli's servicing fee is what you receive.  Any performance calculations or representations will always use your "Net Rate".

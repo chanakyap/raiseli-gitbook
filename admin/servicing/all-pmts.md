@@ -1,0 +1,1 @@
+**All PMTS** is the sum of all actual payments received
